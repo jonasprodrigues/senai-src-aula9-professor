@@ -110,10 +110,10 @@ function Alunos() {
                                                 <td>{aluno.email}</td>
                                                 <td>
                                                 <button className="botao-acao" onClick={() => EditarAlunoPage(aluno.id)}>
-                                                Editar
+                                                     Editar
                                                 </button>
                                                 <button className="botao-acao botao-excluir" onClick={() => ExcluirAluno(aluno.id)}>
-                                                Excluir
+                                                      Excluir
                                                 </button>
                                                 </td>
                                             </tr>

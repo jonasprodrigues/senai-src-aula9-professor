@@ -32,7 +32,7 @@ usuário para a página de login ao clicar no botão de sair
                    <a href="/alunos">Alunos</a>
                </li>
                <li>
-                    <a href="#">Professores</a>
+                    <a href="/Professores">Professores</a>
              </li>
          </ul>
 

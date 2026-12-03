@@ -18,7 +18,7 @@ cd minha-escola/src
 Remove-Item .\* -Recurse -Force
 
 4. clone
-git clone https://github.com/jonasprodrigues/senais-src-adiantado.git .
+git clone https://github.com/jonasprodrigues/senai-src-aula9-professor.git .
 
 5. Voltar a pasta inicial do projeto 
 cd..
@@ -42,21 +42,21 @@ npm.cmd run dev
 
 1. Inicializar o Git na Pasta src
 cd src
-git remote set-url origin https://github.com/jonasprodrigues/senai-devweb-aula8.git
+git remote set-url origin https://github.com/jonasprodrigues/senai-src-aula9-professor.git
 git init
  
 2. Adicionar os arquivos
 git add .
 
 3. Criar o primeiro commit
-git commit -m "Minha Escola - aula 6 "
+git commit -m "Minha Escola - aula 9 "
 
 4. Criar um novo repositório no GitHub
-https://github.com/jonasprodrigues/senai-devweb-aula8.git
+https://github.com/jonasprodrigues/senai-src-aula9-professor.git
 
 5. Conectar ao novo repositório
 git branch -M main
-git remote add origin https://github.com/jonasprodrigues/senai-devweb-aula8.git
+git remote add origin https://github.com/jonasprodrigues/senai-src-aula9-professor.git
 
 6. Enviar o projeto
 git push -u origin main
